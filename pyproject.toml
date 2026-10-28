@@ -1,0 +1,31 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ambient-iot"
+version = "0.1.0"
+description = "Ambient IoT backscatter PHY and link budget (3GPP Rel-19/20)"
+readme = "README.md"
+requires-python = ">=3.9"
+license = {text = "MIT"}
+authors = [{name = "Sunny Arelli"}]
+keywords = ["6G", "3GPP", "Release 20", "wireless", "5G-Advanced"]
+dependencies = ["numpy>=1.22"]
+
+[project.urls]
+Homepage = "https://github.com/sunnyarelli/-ambient-iot"
+Issues = "https://github.com/sunnyarelli/-ambient-iot/issues"
+
+[project.optional-dependencies]
+dev = ["pytest>=7"]
+
+[project.scripts]
+ambient-iot = "ambient_iot.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
