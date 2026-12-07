@@ -1,3 +1,5 @@
+#!/usr/bin/env python3
+
 """Ambient IoT device-to-reader (D2R) physical layer: the PDRCH.
 
 Author: Rajib Dash
