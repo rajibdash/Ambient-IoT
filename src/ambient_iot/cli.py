@@ -1,3 +1,5 @@
+#!/usr/bin/env python3
+
 """Command-line demonstration of the Ambient IoT toolkit.
 
 Author: Rajib Dash
