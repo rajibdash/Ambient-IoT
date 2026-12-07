@@ -1,3 +1,5 @@
+#!/usr/bin/env python3
+
 """Tests of the repository's documentation conventions.
 
 Author: Rajib Dash
