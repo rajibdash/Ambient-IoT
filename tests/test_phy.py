@@ -1,3 +1,5 @@
+#!/usr/bin/env python3
+
 """Tests of the D2R (PDRCH) additions: BPSK and the coded transmit/receive chain.
 
 Author: Rajib Dash
