@@ -1,3 +1,5 @@
+#!/usr/bin/env python3
+
 """Tests of the R2D (PRDCH) link: OFDM-based OOK, synchronisation and time tracking.
 
 Author: Rajib Dash
