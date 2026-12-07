@@ -1,3 +1,5 @@
+#!/usr/bin/env python3
+
 """Channel coding for the Ambient IoT device-to-reader (D2R) link.
 
 Author: Rajib Dash
