@@ -1,3 +1,5 @@
+#!/usr/bin/env python3
+
 """End-to-end Ambient IoT inventory workflow.
 
 Author: Rajib Dash
