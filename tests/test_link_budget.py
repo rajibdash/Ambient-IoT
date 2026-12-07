@@ -1,3 +1,5 @@
+#!/usr/bin/env python3
+
 """Tests of the device types and the extended link budget.
 
 Author: Rajib Dash
