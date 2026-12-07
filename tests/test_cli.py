@@ -1,3 +1,5 @@
+#!/usr/bin/env python3
+
 """Tests of the ``ambient-iot`` command-line demonstration.
 
 Author: Rajib Dash
