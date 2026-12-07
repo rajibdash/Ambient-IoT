@@ -1,7 +1,6 @@
 # Ambient-IoT
 
-<!--[![CI](https://github.com/sunnyarelli/-ambient-iot/actions/workflows/ci.yml/badge.svg)](https://github.com/sunnyarelli/-ambient-iot/actions/workflows/ci.yml) 
--->
+[![CI](https://github.com/rajibdash/Ambient-IoT/actions/workflows/ci.yml/badge.svg)](https://github.com/rajibdash/Ambient-IoT/actions/workflows/ci.yml) 
 
 **Ambient IoT** is the battery-less, ultra-low-power device class 3GPP studied in Rel-18 (TR 38.848), began
 normative work on in Rel-19, and extends in Rel-20/6G. Devices harvest RF energy and talk back with
