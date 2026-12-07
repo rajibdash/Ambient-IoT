@@ -1,3 +1,5 @@
+#!/usr/bin/env python3
+
 """Link budget for Ambient IoT devices.
 
 Author: Rajib Dash
