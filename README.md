@@ -484,7 +484,6 @@ as challenges beyond it; none of it is modelled yet.
 
 **Repository**
 
-- `pyproject.toml` still names the original author and project URLs; they should be reviewed.
 - `pyproject.toml` declares Python 3.9 support, but CI starts at 3.10.
 - The `license = {text = "MIT"}` form in `pyproject.toml` triggers a setuptools deprecation warning at build time.
 - Linting, type checking and coverage measurement are not part of CI.
