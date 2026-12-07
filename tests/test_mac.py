@@ -1,3 +1,5 @@
+#!/usr/bin/env python3
+
 """Tests of the MAC layer: paging, random access, segmentation and retransmission.
 
 Author: Rajib Dash
