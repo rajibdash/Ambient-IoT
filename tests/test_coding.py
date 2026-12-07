@@ -1,3 +1,5 @@
+#!/usr/bin/env python3
+
 """Tests of the LTE convolutional code and block-level repetition.
 
 Author: Rajib Dash
