@@ -11,7 +11,7 @@ requires-python = ">=3.9"
 license = {text = "MIT"}
 authors = [{name = "Rajib Dash"}]
 keywords = ["6G", "3GPP", "Release 20", "wireless", "5G-Advanced"]
-dependencies = ["numpy>=1.22"]
+dependencies = ["numpy>=2.0"]
 
 [project.urls]
 Homepage = "https://github.com/rajibdash/Ambient-IoT"
