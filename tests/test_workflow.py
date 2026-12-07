@@ -1,3 +1,5 @@
+#!/usr/bin/env python3
+
 """Tests of the end-to-end inventory workflow across all layers.
 
 Author: Rajib Dash
