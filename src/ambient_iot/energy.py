@@ -1,3 +1,5 @@
+#!/usr/bin/env python3
+
 """Energy harvesting and the ON/OFF availability cycle of Ambient IoT devices.
 
 Author: Rajib Dash
