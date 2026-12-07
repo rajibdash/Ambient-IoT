@@ -1,3 +1,5 @@
+#!/usr/bin/env python3
+
 """Tests of the energy-harvesting model and the ON/OFF availability cycle.
 
 Author: Rajib Dash
