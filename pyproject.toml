@@ -5,7 +5,7 @@ build-backend = "setuptools.build_meta"
 [project]
 name = "ambient-iot"
 version = "0.1.0"
-description = "Ambient IoT backscatter PHY and link budget (3GPP Rel-19/20)"
+description = "Ambient IoT (3GPP Rel-19/20) PHY, MAC, energy harvesting and link budget"
 readme = "README.md"
 requires-python = ">=3.9"
 license = {text = "MIT"}
