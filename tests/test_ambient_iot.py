@@ -1,3 +1,5 @@
+#!/usr/bin/env python3
+
 """Baseline tests of the uncoded D2R physical layer and the backscatter link budget.
 
 Author: Rajib Dash
