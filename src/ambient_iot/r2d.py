@@ -1,3 +1,5 @@
+#!/usr/bin/env python3
+
 """Ambient IoT reader-to-device (R2D) physical layer: the PRDCH.
 
 Author: Rajib Dash
