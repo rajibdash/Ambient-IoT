@@ -1,3 +1,5 @@
+#!/usr/bin/env python3
+
 """Ambient IoT medium access control (MAC): paging, random access and segmentation.
 
 Author: Rajib Dash
