@@ -1,3 +1,5 @@
+#!/usr/bin/env python3
+
 """Ambient IoT (3GPP Rel-19/20) physical layer, MAC, energy and link-budget toolkit.
 
 Author: Rajib Dash
